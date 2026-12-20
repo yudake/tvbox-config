@@ -1,0 +1,2202 @@
+{
+  "checked_at_utc": "2026-12-20T06:49:54.102851+00:00",
+  "location": "GitHub Actions runner",
+  "method": "ac=list and ac=detail; metadata only; not playback testing",
+  "total": 89,
+  "counts": {
+    "ok": 62,
+    "format_error": 5,
+    "network_or_server_error": 15,
+    "restricted_or_html": 6,
+    "not_found": 1
+  },
+  "results": [
+    {
+      "name": "TV-1080资源",
+      "api": "https://api.1080zyku.com/inc/api_mac10.php",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 609
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 204
+        }
+      ]
+    },
+    {
+      "name": "AV-155资源",
+      "api": "https://155api.com/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 305
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 273
+        }
+      ]
+    },
+    {
+      "name": "TV-360资源",
+      "api": "https://360zy.com/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 929
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 255
+        }
+      ]
+    },
+    {
+      "name": "TV-CK资源",
+      "api": "https://ckzy.me/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 137
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 109
+        }
+      ]
+    },
+    {
+      "name": "TV-U酷资源 (api.ukuapi.com)",
+      "api": "https://api.ukuapi.com/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 214
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 145
+        }
+      ]
+    },
+    {
+      "name": "TV-U酷资源 (api.ukuapi88.com)",
+      "api": "https://api.ukuapi88.com/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 188
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 134
+        }
+      ]
+    },
+    {
+      "name": "TV-ikun资源",
+      "api": "https://ikunzyapi.com/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 182
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 155
+        }
+      ]
+    },
+    {
+      "name": "TV-wujinapi无尽",
+      "api": "https://api.wujinapi.cc/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 300
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 240
+        }
+      ]
+    },
+    {
+      "name": "TV-丫丫点播",
+      "api": "https://cj.yayazy.net/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 244
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 235
+        }
+      ]
+    },
+    {
+      "name": "TV-光速资源",
+      "api": "https://api.guangsuapi.com/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 104
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 96
+        }
+      ]
+    },
+    {
+      "name": "TV-卧龙点播",
+      "api": "https://collect.wolongzyw.com/api.php/provide/vod",
+      "verdict": "format_error",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "status": "non_json",
+          "elapsed_ms": 6757
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "status": "non_json",
+          "elapsed_ms": 706
+        }
+      ]
+    },
+    {
+      "name": "TV-卧龙资源 (collect.wolongzy.cc)",
+      "api": "https://collect.wolongzy.cc/api.php/provide/vod",
+      "verdict": "network_or_server_error",
+      "checks": [
+        {
+          "action": "list",
+          "status": "dns_error",
+          "elapsed_ms": 94
+        },
+        {
+          "action": "detail",
+          "status": "dns_error",
+          "elapsed_ms": 1
+        },
+        {
+          "action": "list",
+          "status": "dns_error",
+          "elapsed_ms": 1
+        },
+        {
+          "action": "detail",
+          "status": "dns_error",
+          "elapsed_ms": 1
+        }
+      ]
+    },
+    {
+      "name": "TV-卧龙资源 (wolongzyw.com)",
+      "api": "https://wolongzyw.com/api.php/provide/vod",
+      "verdict": "format_error",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "status": "non_json",
+          "elapsed_ms": 1716
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "status": "non_json",
+          "elapsed_ms": 709
+        }
+      ]
+    },
+    {
+      "name": "TV-天涯资源",
+      "api": "https://tyyszy.com/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 202
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 240
+        }
+      ]
+    },
+    {
+      "name": "TV-如意资源",
+      "api": "https://cj.rycjapi.com/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 1862
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 1432
+        }
+      ]
+    },
+    {
+      "name": "TV-小猫咪资源",
+      "api": "https://zy.xmm.hk/api.php/provide/vod",
+      "verdict": "network_or_server_error",
+      "checks": [
+        {
+          "action": "list",
+          "status": "dns_error",
+          "elapsed_ms": 155
+        },
+        {
+          "action": "detail",
+          "status": "dns_error",
+          "elapsed_ms": 0
+        },
+        {
+          "action": "list",
+          "status": "dns_error",
+          "elapsed_ms": 1
+        },
+        {
+          "action": "detail",
+          "status": "dns_error",
+          "elapsed_ms": 1
+        }
+      ]
+    },
+    {
+      "name": "TV-新浪点播",
+      "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 255
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 384
+        }
+      ]
+    },
+    {
+      "name": "TV-无尽资源 (api.wujinapi.com)",
+      "api": "https://api.wujinapi.com/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 204
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 148
+        }
+      ]
+    },
+    {
+      "name": "TV-无尽资源 (api.wujinapi.me)",
+      "api": "https://api.wujinapi.me/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 126
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 77
+        }
+      ]
+    },
+    {
+      "name": "TV-无尽资源 (api.wujinapi.net)",
+      "api": "https://api.wujinapi.net/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 177
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 156
+        }
+      ]
+    },
+    {
+      "name": "TV-旺旺短剧",
+      "api": "https://wwzy.tv/api.php/provide/vod",
+      "verdict": "restricted_or_html",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "status": "html",
+          "elapsed_ms": 530
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "status": "html",
+          "elapsed_ms": 486
+        }
+      ]
+    },
+    {
+      "name": "TV-旺旺资源",
+      "api": "https://api.wwzy.tv/api.php/provide/vod",
+      "verdict": "restricted_or_html",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "status": "html",
+          "elapsed_ms": 513
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "status": "html",
+          "elapsed_ms": 455
+        }
+      ]
+    },
+    {
+      "name": "TV-暴风资源",
+      "api": "https://bfzyapi.com/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 412
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 611
+        }
+      ]
+    },
+    {
+      "name": "TV-最大资源",
+      "api": "https://api.zuidapi.com/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 176
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 187
+        }
+      ]
+    },
+    {
+      "name": "TV-樱花资源",
+      "api": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 479
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 580
+        }
+      ]
+    },
+    {
+      "name": "TV-步步高资源",
+      "api": "https://api.yparse.com/api/json",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 1087
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 1190
+        }
+      ]
+    },
+    {
+      "name": "TV-牛牛点播",
+      "api": "https://api.niuniuzy.me/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 235
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 209
+        }
+      ]
+    },
+    {
+      "name": "AV-百万资源",
+      "api": "https://api.bwzyz.com/api.php/provide/vod",
+      "verdict": "network_or_server_error",
+      "checks": [
+        {
+          "action": "list",
+          "status": "network_error",
+          "elapsed_ms": 865
+        },
+        {
+          "action": "detail",
+          "status": "network_error",
+          "elapsed_ms": 472
+        },
+        {
+          "action": "list",
+          "status": "network_error",
+          "elapsed_ms": 463
+        },
+        {
+          "action": "detail",
+          "status": "network_error",
+          "elapsed_ms": 431
+        }
+      ]
+    },
+    {
+      "name": "TV-百度云资源",
+      "api": "https://api.apibdzy.com/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 179
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 217
+        }
+      ]
+    },
+    {
+      "name": "TV-神马云",
+      "api": "https://api.1080zyku.com/inc/apijson.php/",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 272
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 709
+        }
+      ]
+    },
+    {
+      "name": "TV-索尼资源",
+      "api": "https://suoniapi.com/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 256
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 211
+        }
+      ]
+    },
+    {
+      "name": "TV-红牛资源",
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 118
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 92
+        }
+      ]
+    },
+    {
+      "name": "TV-茅台资源",
+      "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 1112
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 1623
+        }
+      ]
+    },
+    {
+      "name": "TV-虎牙资源",
+      "api": "https://www.huyaapi.com/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 116
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 77
+        }
+      ]
+    },
+    {
+      "name": "TV-豆瓣资源 (caiji.dbzy.tv)",
+      "api": "https://caiji.dbzy.tv/api.php/provide/vod",
+      "verdict": "network_or_server_error",
+      "checks": [
+        {
+          "action": "list",
+          "status": "dns_error",
+          "elapsed_ms": 39
+        },
+        {
+          "action": "detail",
+          "status": "dns_error",
+          "elapsed_ms": 0
+        },
+        {
+          "action": "list",
+          "status": "dns_error",
+          "elapsed_ms": 1
+        },
+        {
+          "action": "detail",
+          "status": "dns_error",
+          "elapsed_ms": 1
+        }
+      ]
+    },
+    {
+      "name": "TV-豆瓣资源 (dbzy.tv)",
+      "api": "https://dbzy.tv/api.php/provide/vod",
+      "verdict": "network_or_server_error",
+      "checks": [
+        {
+          "action": "list",
+          "status": "dns_error",
+          "elapsed_ms": 630
+        },
+        {
+          "action": "detail",
+          "status": "dns_error",
+          "elapsed_ms": 0
+        },
+        {
+          "action": "list",
+          "status": "dns_error",
+          "elapsed_ms": 1
+        },
+        {
+          "action": "detail",
+          "status": "dns_error",
+          "elapsed_ms": 0
+        }
+      ]
+    },
+    {
+      "name": "TV-豪华资源",
+      "api": "https://hhzyapi.com/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 441
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 238
+        }
+      ]
+    },
+    {
+      "name": "TV-速博资源",
+      "api": "https://subocaiji.com/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 564
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 615
+        }
+      ]
+    },
+    {
+      "name": "TV-量子资源",
+      "api": "https://cj.lziapi.com/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 1418
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 1386
+        }
+      ]
+    },
+    {
+      "name": "TV-金鹰点播",
+      "api": "https://jinyingzy.com/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 213
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 151
+        }
+      ]
+    },
+    {
+      "name": "TV-金鹰资源",
+      "api": "https://jyzyapi.com/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 122
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 82
+        }
+      ]
+    },
+    {
+      "name": "TV-閃電资源",
+      "api": "https://sdzyapi.com/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 229
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 196
+        }
+      ]
+    },
+    {
+      "name": "TV-非凡资源",
+      "api": "https://cj.ffzyapi.com/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 1546
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 232
+        }
+      ]
+    },
+    {
+      "name": "TV-飘零资源",
+      "api": "https://p2100.net/api.php/provide/vod",
+      "verdict": "restricted_or_html",
+      "checks": [
+        {
+          "action": "list",
+          "status": "restricted",
+          "http": 403,
+          "elapsed_ms": 70
+        },
+        {
+          "action": "detail",
+          "status": "restricted",
+          "http": 403,
+          "elapsed_ms": 41
+        }
+      ]
+    },
+    {
+      "name": "TV-魔爪资源",
+      "api": "https://mozhuazy.com/api.php/provide/vod",
+      "verdict": "network_or_server_error",
+      "checks": [
+        {
+          "action": "list",
+          "status": "tls_error",
+          "elapsed_ms": 124
+        },
+        {
+          "action": "detail",
+          "status": "tls_error",
+          "elapsed_ms": 63
+        },
+        {
+          "action": "list",
+          "status": "tls_error",
+          "elapsed_ms": 112
+        },
+        {
+          "action": "detail",
+          "status": "tls_error",
+          "elapsed_ms": 70
+        }
+      ]
+    },
+    {
+      "name": "TV-魔都动漫",
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 596
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 650
+        }
+      ]
+    },
+    {
+      "name": "TV-魔都资源",
+      "api": "https://www.mdzyapi.com/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 347
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 511
+        }
+      ]
+    },
+    {
+      "name": "TV-黑木耳",
+      "api": "https://json.heimuer.xyz/api.php/provide/vod",
+      "verdict": "restricted_or_html",
+      "checks": [
+        {
+          "action": "list",
+          "status": "restricted",
+          "http": 403,
+          "elapsed_ms": 127
+        },
+        {
+          "action": "detail",
+          "status": "restricted",
+          "http": 403,
+          "elapsed_ms": 66
+        }
+      ]
+    },
+    {
+      "name": "TV-黑木耳点播",
+      "api": "https://json02.heimuer.xyz/api.php/provide/vod",
+      "verdict": "restricted_or_html",
+      "checks": [
+        {
+          "action": "list",
+          "status": "restricted",
+          "http": 403,
+          "elapsed_ms": 71
+        },
+        {
+          "action": "detail",
+          "status": "restricted",
+          "http": 403,
+          "elapsed_ms": 81
+        }
+      ]
+    },
+    {
+      "name": "AV-91麻豆",
+      "api": "https://91md.me/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 30,
+          "valid_records": 30,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 417
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 30,
+          "valid_records": 30,
+          "records_with_play_field": 30,
+          "status": "ok",
+          "elapsed_ms": 331
+        }
+      ]
+    },
+    {
+      "name": "AV-JKUN资源",
+      "api": "https://jkunzyapi.com/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 91
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 84
+        }
+      ]
+    },
+    {
+      "name": "AV-souav资源",
+      "api": "https://api.souavzy.vip/api.php/provide/vod",
+      "verdict": "restricted_or_html",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "status": "html",
+          "elapsed_ms": 468
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "status": "html",
+          "elapsed_ms": 461
+        }
+      ]
+    },
+    {
+      "name": "AV-乐播资源",
+      "api": "https://lbapi9.com/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 479
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 880
+        }
+      ]
+    },
+    {
+      "name": "AV-奥斯卡资源",
+      "api": "https://aosikazy.com/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 50,
+          "valid_records": 50,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 212
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 50,
+          "valid_records": 50,
+          "records_with_play_field": 50,
+          "status": "ok",
+          "elapsed_ms": 202
+        }
+      ]
+    },
+    {
+      "name": "AV-奶香香",
+      "api": "https://Naixxzy.com/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 50,
+          "valid_records": 50,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 1174
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 50,
+          "valid_records": 50,
+          "records_with_play_field": 50,
+          "status": "ok",
+          "elapsed_ms": 1384
+        }
+      ]
+    },
+    {
+      "name": "AV-森林资源",
+      "api": "https://slapibf.com/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 308
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 251
+        }
+      ]
+    },
+    {
+      "name": "AV-淫水机资源",
+      "api": "https://www.xrbsp.com/api/json.php",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 969
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 205
+        }
+      ]
+    },
+    {
+      "name": "AV-玉兔资源",
+      "api": "https://apiyutu.com/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 10,
+          "valid_records": 10,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 180
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 10,
+          "valid_records": 10,
+          "records_with_play_field": 10,
+          "status": "ok",
+          "elapsed_ms": 391
+        }
+      ]
+    },
+    {
+      "name": "AV-白嫖资源",
+      "api": "https://www.kxgav.com/api/json.php",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 900
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 783
+        }
+      ]
+    },
+    {
+      "name": "AV-精品资源",
+      "api": "https://www.jingpinx.com/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 987
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 1307
+        }
+      ]
+    },
+    {
+      "name": "AV-美少女资源",
+      "api": "https://www.msnii.com/api/json.php",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 338
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 782
+        }
+      ]
+    },
+    {
+      "name": "AV-老色逼资源",
+      "api": "https://apilsbzy1.com/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 10,
+          "valid_records": 10,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 175
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 10,
+          "valid_records": 10,
+          "records_with_play_field": 10,
+          "status": "ok",
+          "elapsed_ms": 110
+        }
+      ]
+    },
+    {
+      "name": "AV-色南国",
+      "api": "https://api.sexnguon.com/api.php/provide/vod",
+      "verdict": "network_or_server_error",
+      "checks": [
+        {
+          "action": "list",
+          "status": "network_error",
+          "elapsed_ms": 78
+        },
+        {
+          "action": "detail",
+          "status": "network_error",
+          "elapsed_ms": 33
+        },
+        {
+          "action": "list",
+          "status": "network_error",
+          "elapsed_ms": 30
+        },
+        {
+          "action": "detail",
+          "status": "network_error",
+          "elapsed_ms": 30
+        }
+      ]
+    },
+    {
+      "name": "AV-色猫资源",
+      "api": "https://api.maozyapi.com/inc/apijson_vod.php",
+      "verdict": "network_or_server_error",
+      "checks": [
+        {
+          "action": "list",
+          "status": "server_error",
+          "http": 523,
+          "elapsed_ms": 132
+        },
+        {
+          "action": "detail",
+          "status": "server_error",
+          "http": 523,
+          "elapsed_ms": 92
+        },
+        {
+          "action": "list",
+          "status": "server_error",
+          "http": 523,
+          "elapsed_ms": 369
+        },
+        {
+          "action": "detail",
+          "status": "server_error",
+          "http": 523,
+          "elapsed_ms": 393
+        }
+      ]
+    },
+    {
+      "name": "AV-辣椒资源",
+      "api": "https://apilj.com/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 803
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 1071
+        }
+      ]
+    },
+    {
+      "name": "AV-香奶儿资源",
+      "api": "https://www.gdlsp.com/api/json.php",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 243
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 815
+        }
+      ]
+    },
+    {
+      "name": "AV-鲨鱼资源",
+      "api": "https://shayuapi.com/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 843
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 1132
+        }
+      ]
+    },
+    {
+      "name": "AV-黄AV资源",
+      "api": "https://www.pgxdy.com/api/json.php",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 158
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 151
+        }
+      ]
+    },
+    {
+      "name": "非凡影视new",
+      "api": "https://api.ffzyapi.com/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 1374
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 212
+        }
+      ]
+    },
+    {
+      "name": "极速资源",
+      "api": "https://jszyapi.com/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 215
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 177
+        }
+      ]
+    },
+    {
+      "name": "快播资源网站",
+      "api": "https://gayapi.com/api.php/provide/vod",
+      "verdict": "network_or_server_error",
+      "checks": [
+        {
+          "action": "list",
+          "status": "dns_error",
+          "elapsed_ms": 10
+        },
+        {
+          "action": "detail",
+          "status": "dns_error",
+          "elapsed_ms": 1
+        },
+        {
+          "action": "list",
+          "status": "dns_error",
+          "elapsed_ms": 1
+        },
+        {
+          "action": "detail",
+          "status": "dns_error",
+          "elapsed_ms": 1
+        }
+      ]
+    },
+    {
+      "name": "杏吧资源",
+      "api": "https://xingba111.com/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 490
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 224
+        }
+      ]
+    },
+    {
+      "name": "华为吧资源",
+      "api": "https://huawei8.live/api.php/provide/vod",
+      "verdict": "network_or_server_error",
+      "checks": [
+        {
+          "action": "list",
+          "status": "timeout",
+          "elapsed_ms": 10352
+        },
+        {
+          "action": "detail",
+          "status": "timeout",
+          "elapsed_ms": 10245
+        },
+        {
+          "action": "list",
+          "status": "timeout",
+          "elapsed_ms": 10244
+        },
+        {
+          "action": "detail",
+          "status": "timeout",
+          "elapsed_ms": 10237
+        }
+      ]
+    },
+    {
+      "name": "淘片资源",
+      "api": "https://taopianapi.com/cjapi/sda/vod",
+      "verdict": "not_found",
+      "checks": [
+        {
+          "action": "list",
+          "status": "missing",
+          "http": 404,
+          "elapsed_ms": 281
+        },
+        {
+          "action": "detail",
+          "status": "missing",
+          "http": 404,
+          "elapsed_ms": 183
+        }
+      ]
+    },
+    {
+      "name": "红牛资源",
+      "api": "https://www.hongniuzy3.com/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 193
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 309
+        }
+      ]
+    },
+    {
+      "name": "索尼-闪电资源",
+      "api": "https://xsd.sdzyapi.com/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 231
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 219
+        }
+      ]
+    },
+    {
+      "name": "金鹰资源采集网",
+      "api": "https://jyzyapi.com/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 78
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 99
+        }
+      ]
+    },
+    {
+      "name": "蜂巢片库",
+      "api": "https://api.fczy888.me/api.php/provide/vod",
+      "verdict": "network_or_server_error",
+      "checks": [
+        {
+          "action": "list",
+          "status": "dns_error",
+          "elapsed_ms": 27
+        },
+        {
+          "action": "detail",
+          "status": "dns_error",
+          "elapsed_ms": 1
+        },
+        {
+          "action": "list",
+          "status": "dns_error",
+          "elapsed_ms": 1
+        },
+        {
+          "action": "detail",
+          "status": "dns_error",
+          "elapsed_ms": 1
+        }
+      ]
+    },
+    {
+      "name": "金马资源网",
+      "api": "https://api.jmzy.com/api.php/provide/vod",
+      "verdict": "network_or_server_error",
+      "checks": [
+        {
+          "action": "list",
+          "status": "dns_error",
+          "elapsed_ms": 229
+        },
+        {
+          "action": "detail",
+          "status": "dns_error",
+          "elapsed_ms": 1
+        },
+        {
+          "action": "list",
+          "status": "dns_error",
+          "elapsed_ms": 1
+        },
+        {
+          "action": "detail",
+          "status": "dns_error",
+          "elapsed_ms": 1
+        }
+      ]
+    },
+    {
+      "name": "大地资源网络",
+      "api": "https://dadiapi.com/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 961
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 1182
+        }
+      ]
+    },
+    {
+      "name": "黄色资源啊啊",
+      "api": "https://hsckzy888.com/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 301
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 257
+        }
+      ]
+    },
+    {
+      "name": "小鸡资源",
+      "api": "https://api.xiaojizy.live/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 235
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 503
+        }
+      ]
+    },
+    {
+      "name": "快车资源阿",
+      "api": "https://caiji.kuaichezy.org/api.php/provide",
+      "verdict": "format_error",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "status": "non_json",
+          "elapsed_ms": 268
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "status": "non_json",
+          "elapsed_ms": 133
+        }
+      ]
+    },
+    {
+      "name": "辣椒资源黄黄",
+      "api": "https://apilj.com/api.php/provide",
+      "verdict": "format_error",
+      "checks": [
+        {
+          "action": "list",
+          "http": 204,
+          "status": "non_json",
+          "elapsed_ms": 727
+        },
+        {
+          "action": "detail",
+          "http": 204,
+          "status": "non_json",
+          "elapsed_ms": 790
+        }
+      ]
+    },
+    {
+      "name": "优质资源库1080zyk6.com高清",
+      "api": "https://api.yzzy-api.com/inc/ldg_api_all.php/provide/vod",
+      "verdict": "format_error",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "status": "non_json",
+          "elapsed_ms": 370
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "status": "non_json",
+          "elapsed_ms": 145
+        }
+      ]
+    },
+    {
+      "name": "iqiyi资源",
+      "api": "https://www.iqiyizyapi.com/api.php/provide/vod",
+      "verdict": "ok",
+      "checks": [
+        {
+          "action": "list",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 0,
+          "status": "ok",
+          "elapsed_ms": 1423
+        },
+        {
+          "action": "detail",
+          "http": 200,
+          "records": 20,
+          "valid_records": 20,
+          "records_with_play_field": 20,
+          "status": "ok",
+          "elapsed_ms": 627
+        }
+      ]
+    },
+    {
+      "name": "细胞采集黄色",
+      "api": "https://www.xxibaozyw.com/api.php/provide/vod",
+      "verdict": "network_or_server_error",
+      "checks": [
+        {
+          "action": "list",
+          "status": "tls_error",
+          "elapsed_ms": 187
+        },
+        {
+          "action": "detail",
+          "status": "tls_error",
+          "elapsed_ms": 122
+        },
+        {
+          "action": "list",
+          "status": "tls_error",
+          "elapsed_ms": 124
+        },
+        {
+          "action": "detail",
+          "status": "tls_error",
+          "elapsed_ms": 68
+        }
+      ]
+    },
+    {
+      "name": "七七影视",
+      "api": "https://www.qiqidys.com/api.php/provide/vod/",
+      "verdict": "network_or_server_error",
+      "checks": [
+        {
+          "action": "list",
+          "status": "network_error",
+          "elapsed_ms": 81
+        },
+        {
+          "action": "detail",
+          "status": "network_error",
+          "elapsed_ms": 17
+        },
+        {
+          "action": "list",
+          "status": "network_error",
+          "elapsed_ms": 19
+        },
+        {
+          "action": "detail",
+          "status": "network_error",
+          "elapsed_ms": 19
+        }
+      ]
+    },
+    {
+      "name": "饭团影视",
+      "api": "https://www.fantuan.tv/api.php/provide/vod/",
+      "verdict": "network_or_server_error",
+      "checks": [
+        {
+          "action": "list",
+          "status": "dns_error",
+          "elapsed_ms": 8
+        },
+        {
+          "action": "detail",
+          "status": "dns_error",
+          "elapsed_ms": 1
+        },
+        {
+          "action": "list",
+          "status": "dns_error",
+          "elapsed_ms": 1
+        },
+        {
+          "action": "detail",
+          "status": "dns_error",
+          "elapsed_ms": 1
+        }
+      ]
+    }
+  ]
+}
