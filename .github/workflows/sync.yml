@@ -1,4 +1,4 @@
-name: Sync TVBox config
+name: Sync TVBox and CMSPlayer config
 
 on:
   schedule:
@@ -28,12 +28,12 @@ jobs:
         run: python3 sync.py
       - name: Commit only changed configuration
         run: |
-          if git diff --quiet -- config.json; then
+          if git diff --quiet -- config.json cmsplayer.json; then
             echo 'Config is already current'
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- config.json
-          git commit -m 'Sync TVBox config from upstream'
+          git add -- config.json cmsplayer.json
+          git commit -m 'Sync TVBox and CMSPlayer configs from upstream'
           git push
