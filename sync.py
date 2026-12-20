@@ -1,4 +1,4 @@
-"""Convert a MoonTV-style API list to TVBox configuration."""
+"""Convert a MoonTV-style API list to TVBox and CMSPlayer configurations."""
 from collections import Counter
 from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit
@@ -68,10 +68,22 @@ def main():
     if len(raw) > MAX_BYTES:
         raise ValueError("Input exceeds size limit")
     result = convert(json.loads(raw.decode("utf-8-sig")))
-    output = json.dumps(result, ensure_ascii=False, indent=2) + "\n"
-    temp = args.output.with_suffix(".json.tmp")
-    temp.write_text(output, encoding="utf-8")
-    temp.replace(args.output)
+    cmsplayer = [
+        {"name": site["name"], "api": site["api"]}
+        for site in result["sites"]
+        if site["searchable"] == 1
+    ]
+    if not cmsplayer:
+        raise ValueError("No CMSPlayer API endpoints: refusing to replace existing configurations")
+    for path, data in (
+        (args.output, result),
+        (args.output.with_name("cmsplayer.json"), cmsplayer),
+    ):
+        output = json.dumps(data, ensure_ascii=False, indent=2) + "\n"
+        temp = path.with_suffix(".json.tmp")
+        temp.write_text(output, encoding="utf-8")
+        temp.replace(path)
+    print(f"TVBox: {len(result['sites'])}; CMSPlayer: {len(cmsplayer)}")
 
 if __name__ == "__main__":
     main()
