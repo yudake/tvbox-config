@@ -1,0 +1,35 @@
+name: Validate CMS APIs
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - validate_sources.py
+      - .github/workflows/validate.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tvbox-sync
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Probe CMS API metadata
+        run: python3 validate_sources.py
+      - name: Save validation report
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- health-report.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Record CMS API validation results'
+          git pull --rebase
+          git push
